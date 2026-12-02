@@ -10,7 +10,7 @@ export const FAQS: FaqItem[] = [
   },
   {
     question: "What kind of courses does Pioneer Technologies offer?",
-    answer: "We offer 7 career programs, all priced at ₹8,000: the all-in-one Complete Tech Mastery Package (bundling Full Stack Web Development, Data Science & AI/ML), plus six individual courses — Full Stack Web Development, Data Science, Data Analytics, Artificial Intelligence, Generative AI (Gen AI), and Digital Marketing."
+    answer: "We offer 7 career programs, all priced at ₹15,000: the all-in-one Complete Tech Mastery Package (bundling Full Stack Web Development, Data Science & AI/ML), plus six individual courses — Full Stack Web Development, Data Science, Data Analytics, Artificial Intelligence, Generative AI (Gen AI), and Digital Marketing."
   },
   {
     question: "Are the courses live or recorded?",

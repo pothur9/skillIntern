@@ -12,7 +12,7 @@ export const metadata: Metadata = {
   metadataBase: new URL("https://www.inspireai.in"),
   title: "Pioneer Technologies — India's Leading Career Platform",
   description:
-    "Master in-demand skills with our all-in-one Complete Tech Mastery Package or individual courses — Full Stack Web Development, Data Science, Data Analytics, AI, Gen AI, and Digital Marketing — all at ₹8,000 with Pioneer Technologies.",
+    "Master in-demand skills with our all-in-one Complete Tech Mastery Package or individual courses — Full Stack Web Development, Data Science, Data Analytics, AI, Gen AI, and Digital Marketing — all at ₹15,000 with Pioneer Technologies.",
   keywords: [
     "Pioneer Technologies",
     "online courses",

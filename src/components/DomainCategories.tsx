@@ -8,9 +8,9 @@ const BUNDLE = {
   subtitle: "Data Science • Web Dev • AI/ML — All-in-One",
   desc: "One combo price for three flagship tracks — Full Stack Web Development, Data Science, and Artificial Intelligence (AI/ML). Master React, Node, Python, ML, Deep Learning & Computer Vision.",
   image: "/aiml_course.png",
-  price: "₹8,000",
-  originalPrice: "₹24,000",
-  saves: "Save ₹16,000",
+  price: "₹15,000",
+  originalPrice: "₹45,000",
+  saves: "Save ₹30,000",
   skills: ["Full Stack Web Dev", "Data Science", "AI / ML"],
   href: "/courses/COMBO-001",
 };
@@ -22,7 +22,7 @@ const INDIVIDUAL_COURSES = [
     desc: "Master modern web engineering, REST APIs, databases & cloud deployment.",
     image: "/fullstack_course.png",
     icon: <FaLaptopCode />,
-    price: "₹8,000",
+    price: "₹15,000",
     originalPrice: "₹60,000",
     skills: ["React & Next.js", "Node & MongoDB"],
     href: "/courses/FULLSTACK-001",
@@ -34,7 +34,7 @@ const INDIVIDUAL_COURSES = [
     desc: "Transform raw data into predictive intelligence with Python & Pandas.",
     image: "/datascience_course.png",
     icon: <FaDatabase />,
-    price: "₹8,000",
+    price: "₹15,000",
     originalPrice: "₹60,000",
     skills: ["Python & Pandas", "Machine Learning"],
     href: "/courses/DATASCI-002",
@@ -46,7 +46,7 @@ const INDIVIDUAL_COURSES = [
     desc: "Analyze business metrics and build interactive executive dashboards.",
     image: "/dataanalytics_course.png",
     icon: <FaChartBar />,
-    price: "₹8,000",
+    price: "₹15,000",
     originalPrice: "₹60,000",
     skills: ["SQL & Power BI", "Advanced Excel"],
     href: "/courses/DATAANALYTICS-003",
@@ -58,7 +58,7 @@ const INDIVIDUAL_COURSES = [
     desc: "Build AI apps with PyTorch, Neural Networks, Computer Vision & NLP.",
     image: "/aiml_course.png",
     icon: <FaBrain />,
-    price: "₹8,000",
+    price: "₹15,000",
     originalPrice: "₹60,000",
     skills: ["PyTorch & Vision", "Neural Networks"],
     href: "/courses/AI-004",
@@ -70,7 +70,7 @@ const INDIVIDUAL_COURSES = [
     desc: "Build enterprise Gen AI apps with LangChain, OpenAI APIs & Vector DBs.",
     image: "/genai_course.png",
     icon: <FaBrain />,
-    price: "₹8,000",
+    price: "₹15,000",
     originalPrice: "₹60,000",
     skills: ["LangChain & RAG", "LLMs & Agents"],
     href: "/courses/GENAI-005",
@@ -82,7 +82,7 @@ const INDIVIDUAL_COURSES = [
     desc: "Scale brand revenues with paid performance ads & GA4 conversion funnels.",
     image: "/digitalmarketing_course.png",
     icon: <FaBullhorn />,
-    price: "₹8,000",
+    price: "₹15,000",
     originalPrice: "₹60,000",
     skills: ["Google & Meta Ads", "SEO & GA4"],
     href: "/courses/DIGITALMKTG-006",
@@ -116,7 +116,7 @@ export default function DomainCategories() {
             Explore Our <span style={{ background: "linear-gradient(135deg,#2563eb,#7c3aed)", WebkitBackgroundClip: "text", WebkitTextFillColor: "transparent", backgroundClip: "text" }}>Career Programs</span>
           </h2>
           <p className="section-subtitle" style={{ margin: "0 auto", maxWidth: "620px", color: "#475569" }}>
-            Choose an individual course or save big with our all-in-one bundle — every program is priced at ₹8,000.
+            Choose an individual course or save big with our all-in-one bundle — every program is priced at ₹15,000.
           </p>
         </div>
 
